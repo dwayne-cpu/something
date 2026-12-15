@@ -1,2 +1,2 @@
 # something
-idk haxe test
+idk proxy test
